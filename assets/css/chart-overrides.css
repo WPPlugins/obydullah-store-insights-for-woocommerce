@@ -1,0 +1,19 @@
+/* Chart.js theme overrides for Obydullah Store Insights for WooCommerce */
+
+:root {
+    --osiwoo-chart-primary: #7f54b3;
+    --osiwoo-chart-secondary: #96588a;
+    --osiwoo-chart-accent: #46b450;
+    --osiwoo-chart-warning: #ffb33b;
+    --osiwoo-chart-danger: #dc3232;
+    --osiwoo-chart-info: #00aadc;
+}
+
+/* Chart.js canvas default sizing */
+.osiwoo-chart-container canvas {
+    max-height: 350px;
+}
+
+.osiwoo-chart-wide canvas {
+    max-height: 280px;
+}

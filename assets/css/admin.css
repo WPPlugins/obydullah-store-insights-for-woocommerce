@@ -1,0 +1,385 @@
+/* Obydullah Store Insights for WooCommerce - Admin Styles */
+
+:root {
+    --osiwoo-primary: #7f54b3;
+    --osiwoo-primary-light: #a87ed1;
+    --osiwoo-primary-dark: #5a3a82;
+    --osiwoo-success: #46b450;
+    --osiwoo-warning: #ffb33b;
+    --osiwoo-danger: #dc3232;
+    --osiwoo-info: #00aadc;
+    --osiwoo-bg: #f6f7f7;
+    --osiwoo-card-bg: #fff;
+    --osiwoo-border: #e0e0e0;
+    --osiwoo-text: #1d2327;
+    --osiwoo-text-muted: #757575;
+    --osiwoo-radius: 8px;
+    --osiwoo-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.osiwoo-wrap {
+    max-width: 1400px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.osiwoo-page-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+.osiwoo-logo {
+    font-size: 28px;
+}
+
+.osiwoo-back-link {
+    text-decoration: none;
+    color: var(--osiwoo-text-muted);
+    margin-right: 8px;
+}
+
+/* Tabs */
+.osiwoo-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--osiwoo-border);
+    padding-bottom: 0;
+}
+
+.osiwoo-tab {
+    display: inline-block;
+    padding: 10px 18px;
+    color: var(--osiwoo-text-muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    transition: all 0.15s ease;
+}
+
+.osiwoo-tab:hover {
+    color: var(--osiwoo-primary);
+}
+
+.osiwoo-tab--active {
+    color: var(--osiwoo-primary);
+    border-bottom-color: var(--osiwoo-primary);
+}
+
+/* Filters */
+.osiwoo-filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    background: var(--osiwoo-card-bg);
+    border: 1px solid var(--osiwoo-border);
+    border-radius: var(--osiwoo-radius);
+}
+
+.osiwoo-filter-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.osiwoo-filter-group label {
+    font-weight: 500;
+    color: var(--osiwoo-text);
+}
+
+.osiwoo-select,
+.osiwoo-input {
+    padding: 6px 12px;
+    border: 1px solid var(--osiwoo-border);
+    border-radius: 4px;
+    font-size: 13px;
+    background: #fff;
+}
+
+.osiwoo-custom-dates {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.osiwoo-filter-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* KPI Cards */
+.osiwoo-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.osiwoo-kpi-card {
+    background: var(--osiwoo-card-bg);
+    border: 1px solid var(--osiwoo-border);
+    border-radius: var(--osiwoo-radius);
+    padding: 20px;
+    box-shadow: var(--osiwoo-shadow);
+    transition: transform 0.15s ease;
+}
+
+.osiwoo-kpi-card:hover {
+    transform: translateY(-1px);
+}
+
+.osiwoo-kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--osiwoo-text-muted);
+    margin-bottom: 8px;
+}
+
+.osiwoo-kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--osiwoo-text);
+    line-height: 1.2;
+}
+
+.osiwoo-kpi-trend {
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.osiwoo-kpi-trend.up {
+    color: var(--osiwoo-success);
+}
+
+.osiwoo-kpi-trend.down {
+    color: var(--osiwoo-danger);
+}
+
+.osiwoo-kpi-trend.neutral {
+    color: var(--osiwoo-text-muted);
+}
+
+/* Charts */
+.osiwoo-charts-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.osiwoo-chart-container {
+    background: var(--osiwoo-card-bg);
+    border: 1px solid var(--osiwoo-border);
+    border-radius: var(--osiwoo-radius);
+    padding: 20px;
+    box-shadow: var(--osiwoo-shadow);
+    position: relative;
+}
+
+.osiwoo-chart-container canvas {
+    min-height: 280px;
+    height: 320px;
+    max-height: 400px;
+}
+
+.osiwoo-chart-container h3 {
+    margin: 0 0 15px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--osiwoo-text);
+}
+
+.osiwoo-chart-wide {
+    grid-column: span 1;
+}
+
+.osiwoo-chart-full {
+    grid-column: 1 / -1;
+}
+
+/* Tables */
+.osiwoo-table-wrapper {
+    overflow-x: auto;
+}
+
+.osiwoo-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.osiwoo-table th,
+.osiwoo-table td {
+    padding: 10px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--osiwoo-border);
+}
+
+.osiwoo-table th {
+    font-weight: 600;
+    color: var(--osiwoo-text);
+    background: var(--osiwoo-bg);
+}
+
+.osiwoo-table tr:hover td {
+    background: #f9f9f9;
+}
+
+/* Insights */
+.osiwoo-insights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 16px;
+}
+
+.osiwoo-insight-card {
+    background: var(--osiwoo-card-bg);
+    border: 1px solid var(--osiwoo-border);
+    border-radius: var(--osiwoo-radius);
+    padding: 18px;
+    box-shadow: var(--osiwoo-shadow);
+    border-left: 4px solid var(--osiwoo-info);
+}
+
+.osiwoo-insight-card.severity-warning {
+    border-left-color: var(--osiwoo-warning);
+}
+
+.osiwoo-insight-card.severity-critical {
+    border-left-color: var(--osiwoo-danger);
+}
+
+.osiwoo-insight-card.severity-info {
+    border-left-color: var(--osiwoo-info);
+}
+
+.osiwoo-insight-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--osiwoo-text);
+}
+
+.osiwoo-insight-description {
+    font-size: 13px;
+    color: var(--osiwoo-text-muted);
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.osiwoo-insight-action {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--osiwoo-primary);
+}
+
+/* Loading */
+.osiwoo-loading {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--osiwoo-text-muted);
+}
+
+.osiwoo-spinner {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    border: 3px solid var(--osiwoo-border);
+    border-top-color: var(--osiwoo-primary);
+    border-radius: 50%;
+    animation: osiwoo-spin 0.8s linear infinite;
+    margin-bottom: 10px;
+}
+
+@keyframes osiwoo-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Insights list in overview */
+.osiwoo-insights-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.osiwoo-insight-item {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--osiwoo-border);
+    font-size: 13px;
+}
+
+.osiwoo-insight-item:last-child {
+    border-bottom: none;
+}
+
+.osiwoo-insight-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-right: 6px;
+}
+
+.osiwoo-insight-badge.critical {
+    background: #fce4e4;
+    color: var(--osiwoo-danger);
+}
+
+.osiwoo-insight-badge.warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.osiwoo-insight-badge.info {
+    background: #d4edfc;
+    color: #0c5460;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+    .osiwoo-charts-row {
+        grid-template-columns: 1fr;
+    }
+
+    .osiwoo-chart-wide {
+        grid-column: span 1;
+    }
+
+    .osiwoo-kpi-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .osiwoo-kpi-row {
+        grid-template-columns: 1fr;
+    }
+
+    .osiwoo-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .osiwoo-insights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .osiwoo-tabs {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+}
