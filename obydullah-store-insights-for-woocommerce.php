@@ -6,9 +6,9 @@
  * Description: Obydullah Store Insights for WooCommerce — sales analytics, customer insights, inventory analysis, product performance, and smart business rules.
  * Author: obydullah
  * Text Domain: obydullah-store-insights-for-woocommerce
- * Version: 1.1.0
+ * Version: 1.1.1
  * Domain Path: /languages
- * Requires at least: 6.0
+ * Requires at least: 6.5
  * Requires PHP: 8.0
  * Requires Plugins: woocommerce
  * WooCommerce requires at least: 8.0
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OSIWOO_VERSION', '1.1.0' );
+define( 'OSIWOO_VERSION', '1.1.1' );
 define( 'OSIWOO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'OSIWOO_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'OSIWOO_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );

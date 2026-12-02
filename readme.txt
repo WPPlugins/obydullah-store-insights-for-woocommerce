@@ -3,12 +3,12 @@ Contributors: obydullah
 Plugin URI: https://obydullah.com/project/woo-intelligence-wordpress-plugin
 Tags: analytics, woocommerce, business-intelligence, reports, dashboard
 Text Domain: obydullah-store-insights-for-woocommerce
-Requires at least: 6.0
-Tested up to: 7.0
+Requires at least: 6.5
+Tested up to: 7.2
 Requires PHP: 8.0
 WooCommerce requires at least: 8.0
 WooCommerce tested up to: 11.0
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 Domain Path: /languages
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -62,6 +62,9 @@ Yes. The plugin uses the WooCommerce CRUD API and is fully HPOS-compatible.
 6. Business Insights and recommendations
 
 == Changelog ==
+
+= 1.1.1 =
+* General maintenance and compatibility updates
 
 = 1.1.0 =
 * Renamed all function, class, constant, option, hook, transient, and handle prefixes to OSIWOO for collision safety
